@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: gh-triage
+Version: 0.1.0
+Requires-Dist: gh
+Requires-Dist: click
+Requires-Dist: pygithub
+Requires-Dist: python-dotenv
+Dynamic: requires-dist

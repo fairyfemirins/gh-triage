@@ -1,0 +1,4 @@
+gh
+click
+pygithub
+python-dotenv
