@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: gh-triage
+Version: 0.1.0
+Summary: Autonomous GitHub issue triage CLI tool
+Author: Femirins
+License: MIT
+Requires-Dist: click>=8.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: requests>=2.31.0
+Requires-Dist: python-dotenv>=1.0.0
+Dynamic: author
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary

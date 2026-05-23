@@ -1,0 +1,2 @@
+[console_scripts]
+gh-triage = gh_triage.cli:cli
