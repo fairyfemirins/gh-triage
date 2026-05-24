@@ -1,24 +1,27 @@
 # gh-triage
 
-Autonomous GitHub issue triage CLI.
+Autonomously triage GitHub issues for small repositories or personal projects.
 
 ## Features
-- Auto-label issues (`bug`, `enhancement`, `question`).
-- Auto-assign issues based on labels.
-- Auto-respond to common issue types.
+- Fetches open issues from a GitHub repository.
+- Classifies issues as `bug`, `enhancement`, `question`, or `invalid`.
+- Labels issues and posts a summary comment.
+- Outputs a CLI report for review.
 
 ## Installation
 ```bash
-pip install gh-triage
+pip install -r requirements.txt
 ```
 
 ## Usage
 ```bash
-# Set GitHub token
-echo "GITHUB_TOKEN=your_token_here" > .env
+python gh_triage.py --repo owner/repo
+```
 
-# Triage issues
-gh-triage triage --repo owner/repo
+## Environment Variables
+Create a `.env` file with your GitHub token:
+```
+GITHUB_TOKEN=your_github_token_here
 ```
 
 ## License
